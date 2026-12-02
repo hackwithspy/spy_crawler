@@ -1,4 +1,13 @@
+<p align="center">
+  <img src="spy_bugs_banner.png" alt="SPY_BUGS Banner" width="100%">
+</p>
+# 🕵️ SPY BUG
+### Authorized Web Security Assessment & Vulnerability Scanner
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-red)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Development-orange)
 # SPY_CRAWLER
 
 ### HACK WITH SPY
