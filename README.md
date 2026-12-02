@@ -1,14 +1,24 @@
 <p align="center">
-  <img src="spy_bugs_banner.png" alt="SPY_BUGS Banner" width="100%">
+  <img src="spy_crawler_banner.png" alt="SPY_CRAWLER Banner" width="100%">
 </p>
-# 🕵️ SPY BUG
-### Authorized Web Security Assessment & Vulnerability Scanner
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-red)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Status](https://img.shields.io/badge/Status-Development-orange)
-# SPY_CRAWLER
+<h1 align="center">🕷️ SPY_CRAWLER</h1>
+
+<h3 align="center">Automated Web Reconnaissance & Intelligent Website Crawler</h3>
+
+<p align="center">
+  <b>HACK WITH SPY</b><br>
+  Think Like a Hacker. Defend Like a Professional.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Platform-Kali%20Linux-red">
+  <img src="https://img.shields.io/badge/License-MIT-green">
+  <img src="https://img.shields.io/badge/Version-1.1.0-orange">
+  <img src="https://img.shields.io/badge/Status-Development-yellow">
+</p>
+
 
 ### HACK WITH SPY
 **Automated Web Reconnaissance Tool**
