@@ -1,6 +1,6 @@
 <p align="center">
   <img src="spy_crawler_banner.png"
-       alt="SPY_CRAWLER Spider Banner"
+       alt="spy_crawler_banner.png"
        width="100%">
 </p>
 <p>
