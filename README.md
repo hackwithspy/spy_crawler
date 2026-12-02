@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="spy_crawler_banner.png"
-       alt="SPY_CRAWLER Spider Banner"
-       width="100%">
-</p>
+<p>
 
 <h1 align="center">🕷️ SPY_CRAWLER</h1>
 
