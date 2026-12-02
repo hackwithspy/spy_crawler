@@ -136,14 +136,13 @@ Respect robots.txt, website terms, rate limits, and applicable laws.
 
 The author is not responsible for unauthorized or illegal use of this software.
 
-## Developer
+## 👨‍💻 Developer
 
-**HACK WITH SPY**
+- **GitHub:** [@hackwithspy](https://github.com/hackwithspy)
+- **Instagram:** [@hacked_with_spy_](https://www.instagram.com/hacked_with_spy_/)
+- **Project:** [SPY_CRAWLER](https://github.com/hackwithspy/spy_crawler
 
-GitHub: https://github.com/hackwithspy
 
-Tagline: Think Like a Hacker. Defend Like a Professional.
 
-## Version
+⭐ If you find this project useful, consider starring the repository.
 
-Current Version: 1.1.0
