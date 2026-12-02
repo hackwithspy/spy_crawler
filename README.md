@@ -1,4 +1,3 @@
-![Uploading spy_crawler_banner.png…]()
 <p align="center">
   <img src="spy_crawler_banner.png"
        alt="spy_crawler_banner.png"
